@@ -16,8 +16,7 @@ Emulación standalone y plugin (`CLAP`, `VST3`, `AUv2`, `VST2`, `WASM`) de la fa
 - Carga de bancos `.abdbank` y muestras vía `RomplerWavePool`.
 
 ## Estado
-- Scaffolding inicial listo (`v0.1.0-alpha`).
-- Pendiente: `dry/CMakeLists.txt`, `wasm/CMakeLists.txt`, `WebUI/` completo, faceplate/icono dedicados y smoke tests.
+- Implementación activa (`v0.1.0-alpha`): `dry/CMakeLists.txt` (`ABDRSynthTemplate.cmake`), `wasm/CMakeLists.txt` (`abdrs760_dsp.wasm`), `WebUI/` completo, `Tests/S760DrySmoke.cpp`, `Tests/S760PluginAdapterTests.cpp` y `Tests/suiteCompliance.test.js`.
 
 ## Paso 0 — SDKs y Bancos (`WORKING FOLDER`)
 

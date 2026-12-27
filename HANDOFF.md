@@ -1,11 +1,7 @@
 # Handoff — ABDRS760 (v0.1.0-alpha)
 
-- **Status**: Repo inicializado con los 4 documentos obligatorios y configuración ignore.
+- **Status**: Implementación activa (`v0.1.0-alpha`) publicada en `https://github.com/ajabadia/ABDRS760.git`.
+- **Árbol real**: `DspSources.cmake`, `dry/CMakeLists.txt` (`ABDRSynthTemplate.cmake`), `wasm/CMakeLists.txt` (`abdrs760_dsp.wasm`), `Source/Plugin/`, `WebUI/`, `Tests/S760DrySmoke.cpp`, `Tests/S760PluginAdapterTests.cpp` y `Tests/suiteCompliance.test.js`.
+- **Bancos**: `workspace.requiredBanks` con las 4 librerías `local_only` registradas en `ABDFactoryBanks/factory_banks_catalog.json`.
 - **Engine**: `ABDShared/Code/SynthEngines/RolandS7xx/` (`roland_s7xx_synth`, `ISoundEngine`).
 - **Shared UI**: `ABDShared/Components/SynthEngines/RolandS7xx/RolandS7xxEnginePanel.js`.
-- **Next**:
-  1. Conectar remoto GitHub (`ajabadia/ABDRS760`).
-  2. Añadir `DspSources.cmake`, `dry/CMakeLists.txt`, `wasm/CMakeLists.txt` y `Source/Plugin/`.
-  3. Crear `WebUI/` (con `showTabBar: false`, `ensureWorkspaceGate`, `UnifiedBankModal`, `MultiBusFxRackModal`, `bootSplash` con faceplate, `favicon.png`).
-  4. Reutilizar / importar bancos Roland S-7xx en `WORKING FOLDER/ABDSynths/ABDRS760/Banks/`.
-  5. Pasar `SUITE_COMPLIANCE_CHECKLIST.md` y smoke tests.
