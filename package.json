@@ -1,6 +1,6 @@
 {
   "name": "abdrs760",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha",
   "private": true,
   "description": "ABDRS760 — Roland S-760 / S-7xx Sampler (ABDShared::RolandS7xxSynth)",
   "type": "module",
