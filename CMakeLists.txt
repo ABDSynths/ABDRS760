@@ -55,9 +55,6 @@ target_include_directories(ABDRS760_PluginAdapterTests PRIVATE
     "${ABDSHARED_CODE_DIR}"
     "${ABDSHARED_CODE_DIR}/../SDKs/choc"
 )
-target_compile_definitions(ABDRS760_PluginAdapterTests PRIVATE
-    ABDRS760_TEST_BANK_PATH="${CMAKE_CURRENT_LIST_DIR}/Roland_S760.abdbank"
-)
 target_link_libraries(ABDRS760_PluginAdapterTests PRIVATE
     ABDShared::RolandS7xxSynth
     ABDShared::StructuredRompler

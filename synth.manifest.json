@@ -48,6 +48,12 @@
     "requiredRepos": [
       "ABDShared",
       "ABDFactoryBanks"
+    ],
+    "requiredBanks": [
+      "BestService_Gigapack_CD1.abdbank",
+      "BestService_Gigapack_CD2.abdbank",
+      "Northstar_Drumscapes_Hits.abdbank",
+      "Northstar_Drumscapes_Vol1.abdbank"
     ]
   }
 }
