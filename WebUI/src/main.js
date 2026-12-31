@@ -23,7 +23,7 @@ export function mountStandaloneS760(rootEl, options = {}) {
     parameters: PARAMETERS_SPEC.parameters,
     i18n,
     maxVoices: 32,
-    aboutRepo: 'ajabadia/ABDRS760',
+    aboutRepo: 'ABDSynths/ABDRS760',
     aboutVersion: '0.1.0',
     aboutImageSrc: './assets/models/roland-s7xx.webp',
     keyboardSpecs: {

@@ -264,7 +264,7 @@ namespace abd::plugin
 const PluginDescriptor& getPluginDescriptor()
 {
     static const PluginDescriptor kDesc {
-        "com.abdsynths.abdrs760", "ABDRS760", "ABD Synths", "https://github.com/ajabadia/ABDRS760", "0.1.0",
+        "com.abdsynths.abdrs760", "ABDRS760", "ABD Synths", "https://github.com/ABDSynths/ABDRS760", "0.1.0",
         "Roland S-760 / S-7xx Digital Sampler", 0x53373630u, 1024, 768, true, true, 0u
     };
     return kDesc;
